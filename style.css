@@ -1,0 +1,33 @@
+body {
+    background-color: #ffe8c6;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: orange;
+    margin-bottom: 20px;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 70%;
+    background-color: #fff2dc;
+}
+
+th {
+    background-color: orange;
+    color: black;
+    padding: 10px;
+    border: 1px solid red;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid purple;
+}
+
+td:nth-child(2) {
+    color: blue;
+}
